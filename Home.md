@@ -1,1 +1,1 @@
-Welcome to the ProjectTest wiki!
+GO TO [[ProjectTest:대문]]
