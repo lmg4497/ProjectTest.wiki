@@ -1,0 +1,1 @@
+Text is available under the [Creative Commons Attribution-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-sa/4.0/); additional terms may apply. By using this site, you agree to the [[Terms of use|ProjectTest:이용 약관]] and [[Privacy Policy|ProjectTest:정보 정책]].
