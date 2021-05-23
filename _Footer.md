@@ -1,1 +1,1 @@
-Text is available under the [Creative Commons Attribution-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-sa/4.0/); additional terms may apply. By using this site, you agree to the [[Terms of use|ProjectTest:이용 약관]] and [[Privacy Policy|ProjectTest:정보 정책]].
+모든 문서는 [크리에이티브 커먼즈 저작자표시-동일조건변경허락 4.0 국제](https://creativecommons.org/licenses/by-sa/4.0/deed.ko) 에 따라 사용할 수 있으며, 추가적인 조건이 적용될 수 있습니다. 자세한 내용은 [[이용 약관|ProjectTest:이용 약관]]을 참고하십시오.
